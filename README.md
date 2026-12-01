@@ -1,20 +1,105 @@
-## Hi, I'm Ahmed 👋
 
-🎓 Applied Informatics student at the University of Klagenfurt
-Passionate about software development
+# Hi, I'm Ahmed 👋
 
-### Projects
+🎓 Applied Informatics student at the University of Klagenfurt, Austria.
 
-* **Multiplayer Monopoly Game** – Java-based team project with multiplayer game logic
-* **Web Platform (Marketplace-style)** – Angular application with user and listing management
-* **Android App: Euro Games** – Kotlin-based app for match results and predictions
+Interested in software development, IT security, networking, and Linux systems. I enjoy building practical applications, exploring new technologies, and working on challenging projects.
 
-### 🛠️ Tech Stack
+## 🚀 Featured Projects
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="40" title="Java"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="40" title="Spring"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="40" title="Kotlin"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="40" title="Angular"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" title="HTML5"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" title="CSS3"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" title="JavaScript"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="40" title="PostgreSQL"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" title="Git"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" title="Docker"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="40" title="Linux"/>   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ubuntu/ubuntu-original.svg" width="40" title="Ubuntu"/>
+### 📄 PDF Template Studio | In Development
 
-### 📊 Most Used Languages
+An independently developed full-stack web application for template-based PDF generation.
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedIBRAHIM01\&layout=compact\&langs_count=8)](https://github.com/AhmedIBRAHIM01)
+- User registration and authentication
+- Creation, storage, and management of PDF templates
+- Template-based PDF generation
+- Deployment using Docker, Nginx, and GitHub Actions
+- Planned extension with a public REST API
 
-Feel free to check out my projects or get in touch!
+**Tech Stack:** Java, Spring Boot, Angular, TypeScript, Supabase, PostgreSQL, Docker
+
+[🌐 Live Demo](https://pdf.ahmedibrahim.at) · [💻 Source Code](https://github.com/AhmedIBRAHIM01/pdf-api-saas)
+
+---
+
+### 🎲 Multiplayer Monopoly
+
+A multiplayer Monopoly game developed as part of a university team project.
+
+**My contribution:**
+- Multiplayer functionality
+- Client-server communication using WebSockets
+- Network integration and deployment
+
+**Tech Stack:** Java, Kotlin, Android, WebSockets, Docker
+
+[Server Repository](https://github.com/Software-Engineering-II-Gruppe2/Monopoly-Server) · [Client Repository](https://github.com/Software-Engineering-II-Gruppe2/Monopoly-Client)
+
+---
+
+### ⚽ Football Championship App
+
+An Android application for football match results and predictions.
+
+**Tech Stack:** Kotlin, Android Studio
+
+[Source Code](https://github.com/AppDev2024-footballApp/AppDev_Project_EM-App)
+
+---
+
+### 🛒 Online Marketplace
+
+An Angular-based web application featuring user management, listings, and user interactions.
+
+**Tech Stack:** Angular, TypeScript, HTML, CSS
+
+[Source Code](https://github.com/yahorpaulson/online-marketplace)
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,kotlin,python,js,ts" />
+
+### Frameworks & Web Technologies
+
+<img src="https://skillicons.dev/icons?i=spring,angular,html,css" />
+
+### Databases & Backend
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase" />
+
+### DevOps & Development Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,githubactions,nginx" />
+
+### Operating Systems
+
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
+
+### Networking
+
+- TCP/IP
+- WebSockets
+- Socket Programming
+- Wireshark
+
+## 📚 Currently Exploring
+
+- IT Security
+- Computer Networks
+- Distributed Systems
+- Linux Server Administration
+- REST API Development
+
+## 📫 Contact
+
+- GitHub: [AhmedIBRAHIM01](https://github.com/AhmedIBRAHIM01)
+- Email: [ahmed_ibrahim@gmx.at](mailto:ahmed_ibrahim@gmx.at)
+
+---
+
+Always interested in learning new technologies and gaining practical experience through exciting projects.
